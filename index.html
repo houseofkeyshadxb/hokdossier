@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>House of Keysha Empire | Master Technical & Operational Dossier</title>
+<style>
+:root{
+  --bg:#100b0d;--panel:#1b1216;--panel2:#24171d;--ink:#f6eee9;--muted:#c1aeb2;
+  --gold:#d6b36a;--gold2:#f0d99e;--line:#493039;--red:#7d263d;--green:#75c69a;
+  --amber:#e4b85f;--danger:#e78a8a;--shadow:0 18px 55px rgba(0,0,0,.28)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top left,#351923 0,transparent 36%),var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--gold2);text-decoration:none;border-bottom:1px solid #8d7044}
+a:hover{color:#fff}
+.wrap{max-width:1180px;margin:auto;padding:28px}
+.hero{padding:54px 0 34px;border-bottom:1px solid var(--line)}
+.kicker{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;font-weight:800}
+h1{font-family:Georgia,serif;font-size:clamp(2.5rem,6vw,5rem);line-height:1.03;margin:.35em 0;color:var(--gold2);font-weight:500}
+.subtitle{font-size:1.15rem;color:var(--muted);max-width:760px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--muted);font-size:.82rem}
+.notice{margin:26px 0;padding:18px 20px;border:1px solid #7b5d31;background:#241d13;border-radius:14px;color:#f4e3bd}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start}
+nav{position:sticky;top:18px;margin-top:30px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+nav strong{display:block;color:var(--gold);margin-bottom:10px}
+nav a{display:block;border:0;color:var(--muted);padding:5px 0;font-size:.9rem}
+nav a:hover{color:var(--gold2)}
+main{min-width:0;padding:24px 0 80px}
+section{scroll-margin-top:24px;margin:0 0 38px}
+h2{font:500 2rem/1.2 Georgia,serif;color:var(--gold2);border-bottom:1px solid var(--line);padding-bottom:12px;margin:0 0 18px}
+h3{color:var(--gold);font-size:1.12rem;margin:24px 0 8px}
+p{margin:10px 0;color:#e9dfe0}
+ul,ol{padding-left:22px;color:#e9dfe0}
+li{margin:6px 0}
+.card{background:linear-gradient(145deg,var(--panel),#171014);border:1px solid var(--line);border-radius:16px;padding:20px;margin:14px 0;box-shadow:var(--shadow)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid .card{margin:0}
+.label{font-size:.72rem;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);font-weight:800}
+.value{font-size:1.02rem;font-weight:700;overflow-wrap:anywhere}
+.status{display:inline-block;border-radius:999px;padding:3px 9px;font-size:.75rem;font-weight:800;letter-spacing:.02em}
+.good{color:#b6f0cd;background:#163426}.warn{color:#f7d992;background:#3b2d14}.bad{color:#ffc2c2;background:#452027}.neutral{color:#d6cbd0;background:#33252c}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.92rem}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--gold2);font-weight:700;background:#24171d}
+td{color:#e9dfe0}
+code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+code{color:#f0d99e;background:#2b1e24;padding:2px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0b0809;border:1px solid var(--line);border-radius:12px;padding:16px;color:#f0d99e}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0}
+.step{flex:1 1 145px;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:.88rem}
+.arrow{color:var(--gold);font-weight:900}
+.callout{border-left:3px solid var(--gold);padding:10px 16px;background:#21171b;color:#eadfdb;margin:16px 0}
+footer{border-top:1px solid var(--line);padding:24px 0 50px;color:var(--muted);font-size:.85rem}
+.small{font-size:.86rem;color:var(--muted)}
+@media(max-width:850px){.layout{grid-template-columns:1fr}nav{position:static;margin-top:20px}.grid{grid-template-columns:1fr}.wrap{padding:18px}}
+@media print{body{background:#fff;color:#111}.hero,h2,h3{color:#45212b}.card,nav,.notice,.step{box-shadow:none;background:#fff;border-color:#aaa;color:#111}p,li,td,.subtitle{color:#222}a{color:#45212b}nav{position:static}.layout{display:block}.wrap{max-width:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="kicker">Confidential · Internal technical handover</div>
+  <h1>House of Keysha<br>Empire</h1>
+  <p class="subtitle">Master Technical &amp; Operational Dossier — a consolidated record of the website, infrastructure, backend, database, customer operations, payments, media systems and outstanding recovery work.</p>
+  <div class="meta">
+    <span class="pill">Version 1.0</span><span class="pill">18 December 2026</span>
+    <span class="pill">Dubai, UAE</span><span class="pill">Prepared for developer / AI-agent handover</span>
+  </div>
+</header>
+
+<div class="notice"><strong>Reading instruction for Manus:</strong> Treat this document as a historical project handover, not proof that every service is currently live. Distinguish implemented, deployed, configured, planned and unverified items. Do not create duplicate projects or overwrite existing assets before auditing the current infrastructure.</div>
+
+<div class="layout">
+<nav aria-label="Table of contents">
+<strong>DOCUMENT INDEX</strong>
+<a href="#executive">1. Executive overview</a>
+<a href="#architecture">2. System architecture</a>
+<a href="#cloudflare">3. Website &amp; Cloudflare</a>
+<a href="#supabase">4. Supabase</a>
+<a href="#render">5. Render &amp; Maxine</a>
+<a href="#github">6. GitHub</a>
+<a href="#booking">7. Booking, quotes &amp; CRM</a>
+<a href="#payments">8. Payments</a>
+<a href="#messaging">9. WhatsApp &amp; Telegram</a>
+<a href="#media">10. Media &amp; monetization</a>
+<a href="#automation">11. Automation workflows</a>
+<a href="#decisions">12. Recorded decisions</a>
+<a href="#status">13. Consolidated status</a>
+<a href="#blockers">14. Blockers</a>
+<a href="#roadmap">15. Recovery roadmap</a>
+<a href="#links">16. Platform links</a>
+<a href="#instructions">17. Instructions to Manus</a>
+</nav>
+
+<main>
+<section id="executive">
+<h2>1. Executive overview</h2>
+<p>House of Keysha Empire is being developed as a connected digital business ecosystem rather than a conventional brochure website. Its intended operating model connects a public-facing luxury website, customer enquiry channels, Maxine AI Concierge, service catalogue, quote builder, booking calendar, payment verification, CRM, content management and media monetization.</p>
+<p>The project has multiple historical website and infrastructure deployments. The central task is to consolidate these into one verified production architecture without losing existing work.</p>
+<div class="grid">
+<div class="card"><div class="label">Public experience</div><div class="value">Website, service pages, enquiry and booking journeys</div></div>
+<div class="card"><div class="label">Application layer</div><div class="value">Maxine AI Concierge on Render</div></div>
+<div class="card"><div class="label">Data layer</div><div class="value">Supabase database, CMS metadata and storage</div></div>
+<div class="card"><div class="label">Delivery / edge layer</div><div class="value">Cloudflare Worker deployment; separate Pages status unverified</div></div>
+</div>
+</section>
+
+<section id="architecture">
+<h2>2. System architecture</h2>
+<div class="flow">
+<div class="step"><strong>Customer</strong><br>Website / WhatsApp / social</div><span class="arrow">→</span>
+<div class="step"><strong>Frontend</strong><br>House of Keysha website</div><span class="arrow">→</span>
+<div class="step"><strong>Backend</strong><br>Maxine on Render</div><span class="arrow">→</span>
+<div class="step"><strong>Data</strong><br>Supabase</div>
+</div>
+<p>GitHub is the source-control layer. Cloudflare is part of the historical website delivery infrastructure. Render hosts the Maxine backend service. Supabase is the intended persistent database and CMS data layer. Cal.com is the selected calendar provider. Payment providers connect to the backend through payment and webhook workflows.</p>
+<div class="callout"><strong>Architecture rule:</strong> Establish which deployment is canonical before changing DNS, environment variables, repositories or production content. Cloudflare Workers, Cloudflare Pages and Vercel are not interchangeable deployment records.</div>
+</section>
+
+<section id="cloudflare">
+<h2>3. Website &amp; Cloudflare infrastructure</h2>
+<h3>Historical Cloudflare deployment</h3>
+<div class="card">
+<div class="label">Recorded public URL</div>
+<div class="value"><a href="https://houseofkeyshaempiredxb.zarathebosslady18.workers.dev">houseofkeyshaempiredxb.zarathebosslady18.workers.dev</a></div>
+<p>Recorded deployment name: <code>houseofkeyshaempiredxb</code>. Platform recorded: Cloudflare Workers. Wrangler version: <code>4.149.0</code>. Deployment version ID: <code>84ba9506-3ac3-4543-ab7c-27b3c4091160</code>. One deployment report recorded 70 files read and 38 uploaded. The output directory was recorded as <code>.</code>.</p>
+</div>
+<p>The original visual direction was premium burgundy, black and gold. The user explicitly preferred the earlier burgundy-and-gold direction over a rose-gold and midnight palette.</p>
+<h3>Website functionality developed or planned</h3>
+<ul>
+<li>Empire homepage and luxury brand presentation.</li>
+<li>Persona and service presentation pages.</li>
+<li>Service catalogue and pricing display.</li>
+<li>Vault / content section.</li>
+<li>Concierge and enquiry pathways.</li>
+<li>WhatsApp enquiry integration.</li>
+<li>API connection to Maxine backend.</li>
+<li>Responsive, mobile-oriented presentation.</li>
+</ul>
+<p>A historical frontend version contained 21 fallback catalogue entries with prices from AED 800 to AED 8,000 and six Vault categories. These were draft/fallback entries, not proof of a fully approved live catalogue.</p>
+<h3>Separate Next.js / Vercel history</h3>
+<p>A subsequent Next.js implementation was developed with homepage, Mistress Keysha and Becky mini-sites, additional persona/division pages, contact forms, Vault and Concierge sections, an admin/editor concept, blog and gallery functionality. A successful Vercel deployment was recorded on 30 October 2026, with 16 routes generated. Another deployment record referenced commit <code>944176d</code> and 19 static pages in its build history.</p>
+<div class="card">
+<div class="label">Recorded Vercel URL</div>
+<div class="value"><a href="https://house-of-keysha.vercel.app">house-of-keysha.vercel.app</a></div>
+<p>Local project directory: <code>~/house-of-keysha</code><br>Recorded Git remote: <code>houseofkeyshadxb/automation-empire.git</code></p>
+</div>
+<h3>Cloudflare / website tasks to verify</h3>
+<ul>
+<li>Determine whether a Cloudflare Pages project exists separately from the Worker.</li>
+<li>Identify the canonical production domain and current live deployment.</li>
+<li>Confirm whether Vercel or Cloudflare currently serves production traffic.</li>
+<li>Verify all enquiry buttons, forms, WhatsApp destinations and backend API URLs.</li>
+<li>Remove draft/fallback catalogue data from production until approved.</li>
+<li>Complete the CMS and connect approved images and galleries.</li>
+</ul>
+</section>
+
+<section id="supabase">
+<h2>4. Supabase infrastructure</h2>
+<p>Supabase was selected as the persistent data infrastructure for House of Keysha and Maxine. Its intended responsibilities include customer records, CRM, booking records, service catalogue, approved offers, payment transactions, content metadata, media access permissions, CMS content and administrative records.</p>
+<h3>Project history — do not confuse project references</h3>
+<table><thead><tr><th>Project reference</th><th>Recorded description</th><th>Historical position</th></tr></thead><tbody>
+<tr><td><code>zeipfubbwqvvkooacusa</code></td><td>Earlier Maxine project</td><td>Previously configured; current status uncertain</td></tr>
+<tr><td><code>yrvahtoizdgsdbmstrgs</code></td><td>Earlier CRM project</td><td>Reported unavailable</td></tr>
+<tr><td><code>rjykqjokbbiveujixuxf</code></td><td><strong>maxine-3-development</strong></td><td>Newer project selected as intended authoritative database; full data verification still required</td></tr>
+</tbody></table>
+<p>Recorded organization: <code>MissAkiru's Dubai</code>. Recorded organization ID: <code>hiriwnvqhdvylivgfxaq</code>.</p>
+<h3>Planned storage buckets</h3>
+<table><thead><tr><th>Bucket</th><th>Intended access</th><th>Purpose</th></tr></thead><tbody>
+<tr><td><code>media-raw</code></td><td>Private</td><td>Original media assets</td></tr>
+<tr><td><code>media-thumbnails</code></td><td>Public</td><td>Preview thumbnails</td></tr>
+<tr><td><code>media-teasers</code></td><td>Public</td><td>Approved promotional teasers</td></tr>
+<tr><td><code>media-clips</code></td><td>Private</td><td>Restricted clips</td></tr>
+</tbody></table>
+<p>The wider media library was reported to contain approximately 68 GB. Cloudflare R2 was later recommended for large private media storage to manage cost. No complete migration has been established. A reported 1,612-file upload progress must not be treated as proof of a completed migration.</p>
+<h3>CMS and environment configuration</h3>
+<p>The CMS work covered admin authentication, homepage editing, profile management, blog management, gallery management, media uploads, content publishing and Supabase persistence.</p>
+<pre>CMS_ADMIN_TOKEN
+SUPABASE_URL
+SUPABASE_SERVICE_KEY
+SUPABASE_ANON_KEY
+GROQ_API_KEY
+MAXINE_SECRET</pre>
+<p>These are environment variable names only. Never print, expose, commit or request secret values in a public handover. Confirm values are configured in the correct deployment environment without disclosing them.</p>
+<div class="callout"><strong>Known CMS error:</strong> “Could not initialize storage. Check the Supabase service key.” The presence of environment variables did not prove that the application was connected to the correct project or had the necessary permissions.</div>
+<h3>Supabase recovery checklist</h3>
+<ol>
+<li>Confirm the intended project URL and project reference.</li>
+<li>Confirm server-side credentials point to that project; do not expose secrets.</li>
+<li>Inspect existing tables, migrations, functions and indexes before creating anything.</li>
+<li>Confirm storage buckets and access policies.</li>
+<li>Review Row Level Security and admin authentication.</li>
+<li>Test upload, edit, save, refresh and publish operations.</li>
+<li>Document backup and rollback procedures.</li>
+</ol>
+</section>
+
+<section id="render">
+<h2>5. Render infrastructure — Maxine AI Concierge</h2>
+<p>Maxine is the backend intelligence and operational coordination layer for House of Keysha.</p>
+<div class="card">
+<div class="label">Recorded service</div>
+<div class="value">maxine-ai-concierge</div>
+<p>Service ID: <code>srv-db5luoqjnfac73auqneg</code><br>Backend URL: <a href="https://maxine-ai-concierge.onrender.com">maxine-ai-concierge.onrender.com</a><br>Health endpoint: <a href="https://maxine-ai-concierge.onrender.com/health">/health</a><br>Repository: <code>zarathebosslady18-dotcom/maxine-ai-concierge</code><br>Branch: <code>main</code><br>Last recorded successful deployment: 11 October 2026<br>Deployment commit: <code>18396175</code></p>
+</div>
+<h3>Backend functionality developed or intended</h3>
+<ul>
+<li>Node.js application and Express 5.</li>
+<li>Supabase integration.</li>
+<li>WhatsApp Web integration.</li>
+<li>Telegram integration.</li>
+<li>PayPal payment service.</li>
+<li>Catalogue management and approval controls.</li>
+<li>Quote and deposit calculations.</li>
+<li>Persona routing and response generation.</li>
+<li>Webhook processing and API endpoints for the frontend.</li>
+</ul>
+<h3>Last recorded health report</h3>
+<table><thead><tr><th>Health field</th><th>Last recorded value</th></tr></thead><tbody>
+<tr><td>Application live</td><td><span class="status good">True</span></td></tr>
+<tr><td>Application ready</td><td><span class="status good">True</span></td></tr>
+<tr><td>Database configured</td><td><span class="status good">True</span></td></tr>
+<tr><td>Database connected</td><td><span class="status good">True</span></td></tr>
+<tr><td>WhatsApp ready</td><td><span class="status bad">False</span></td></tr>
+<tr><td>Telegram configured</td><td><span class="status bad">False</span></td></tr>
+<tr><td>Agent runtime enabled</td><td><span class="status bad">False</span></td></tr>
+<tr><td>Model agent enabled</td><td><span class="status bad">False</span></td></tr>
+<tr><td>Catalogue approved</td><td><span class="status bad">False</span></td></tr>
+<tr><td>Approved offers</td><td>0</td></tr>
+<tr><td>Live booking enabled</td><td><span class="status bad">False</span></td></tr>
+<tr><td>Live payment verification enabled</td><td><span class="status bad">False</span></td></tr>
+</tbody></table>
+<p>A later report in November recorded the health endpoint returning HTTP 503 Service Unavailable. The current service status has not been verified in this dossier. Do not assume the October health report represents current operation.</p>
+<h3>Maxine's intended responsibilities</h3>
+<ol>
+<li>Receive incoming enquiries and identify customer intent.</li>
+<li>Route enquiries to the correct persona and response rules.</li>
+<li>Retrieve approved packages, service descriptions and prices.</li>
+<li>Generate quotations and booking instructions.</li>
+<li>Connect to booking availability and create booking records.</li>
+<li>Track payment status and reconcile verified transactions.</li>
+<li>Update CRM records and notify the operator.</li>
+<li>Generate management and operational reports.</li>
+</ol>
+<h3>Persona rules</h3>
+<ul><li><strong>Keysha:</strong> premium, authoritative and concise communication.</li><li><strong>Becky:</strong> warm and engaging communication.</li><li><strong>Duo:</strong> coordinated communication using the appropriate persona rules.</li></ul>
+<h3>Render recovery tasks</h3>
+<ol>
+<li>Inspect the current service, latest deployment and deployment logs.</li>
+<li>Resolve the reported 503 and identify the failing dependency.</li>
+<li>Check environment variable names and configuration without revealing values.</li>
+<li>Verify Supabase connectivity and correct project targeting.</li>
+<li>Test health and application API endpoints.</li>
+<li>Verify CORS and website origin configuration.</li>
+<li>Test WhatsApp, Telegram, catalogue, booking and payment state transitions.</li>
+</ol>
+</section>
+
+<section id="github">
+<h2>6. GitHub and source-code management</h2>
+<table><thead><tr><th>Repository</th><th>Purpose</th></tr></thead><tbody>
+<tr><td><code>houseofkeyshadxb/automation-empire</code></td><td>House of Keysha website project</td></tr>
+<tr><td><code>zarathebosslady18-dotcom/maxine-ai-concierge</code></td><td>Maxine backend</td></tr>
+</tbody></table>
+<p>Maxine's main branch is recorded as <code>main</code>. A separate feature branch was recorded as <code>feature/house-persona-catalogue</code>. A persona catalogue implementation was committed under <code>8bfd054cff22fee1a0f7531bf8fed7fe330153a6</code>.</p>
+<h3>Source-control requirements</h3>
+<ul>
+<li>Keep website and backend repositories distinct.</li>
+<li>Identify canonical branches and deployment commit hashes before editing.</li>
+<li>Do not deploy an old prototype over the current production website.</li>
+<li>Preserve existing photographs, media and project assets.</li>
+<li>Use small, reversible commits and document changes.</li>
+<li>Keep credentials and secrets out of source control.</li>
+</ul>
+</section>
+
+<section id="booking">
+<h2>7. Booking, quotations and CRM</h2>
+<div class="flow">
+<div class="step">Customer discovery</div><span class="arrow">→</span><div class="step">Lead capture</div><span class="arrow">→</span><div class="step">Persona matching</div><span class="arrow">→</span><div class="step">Approved quotation</div>
+</div>
+<div class="flow">
+<div class="step">Cal.com booking</div><span class="arrow">→</span><div class="step">Deposit / payment</div><span class="arrow">→</span><div class="step">Verification</div><span class="arrow">→</span><div class="step">CRM update &amp; confirmation</div>
+</div>
+<p>Cal.com was selected as the calendar integration. The latest recorded deposit policy is 25% of the agreed session total, credited against the final session price. This supersedes earlier 30% references. Supported business currencies are AED and USD.</p>
+<h3>CRM data requirements</h3>
+<ul><li>Customer profile and contact details.</li><li>Enquiry and conversation history.</li><li>Persona preference and package selection.</li><li>Quote history and agreed amount.</li><li>Booking status and calendar reference.</li><li>Deposit and payment status.</li><li>Customer lifetime value and follow-up history.</li></ul>
+<h3>Booking integration requirements</h3>
+<ul><li>Availability retrieval and conflict prevention.</li><li>Booking creation and confirmation.</li><li>Rescheduling and cancellation.</li><li>Calendar synchronization.</li><li>Payment-linked booking state transitions.</li></ul>
+</section>
+
+<section id="payments">
+<h2>8. Payment infrastructure</h2>
+<table><thead><tr><th>Provider</th><th>Recorded position</th></tr></thead><tbody>
+<tr><td>PayPal Business</td><td>Verified; selected as first integration</td></tr>
+<tr><td>Payoneer</td><td>Verified; integration decision pending</td></tr>
+<tr><td>Stripe</td><td>Blocked by business-license requirement</td></tr>
+<tr><td>Careem Pay</td><td>Personal account</td></tr>
+<tr><td>MetaMask</td><td>Verified</td></tr>
+<tr><td>Alby</td><td>Undecided</td></tr>
+</tbody></table>
+<p>Backend work included a PayPal Orders v2 adapter, webhook endpoint, webhook signature verification, payment-related database safeguards and deposit calculation logic.</p>
+<p>Recorded webhook path: <code>/functions/v1/paypal-webhook</code>. Verify that this path is correctly routed in the actual deployed architecture before relying on it.</p>
+<h3>Required payment safeguards</h3>
+<ul>
+<li>Verify transaction authenticity and webhook signatures.</li>
+<li>Match the correct customer and booking/order ID.</li>
+<li>Verify amount and currency.</li>
+<li>Prevent duplicate webhook processing.</li>
+<li>Handle failed, reversed and refunded payments.</li>
+<li>Maintain an auditable transaction record.</li>
+<li>Only confirm bookings after the required payment checks.</li>
+</ul>
+<p>Manual operator verification remains necessary until automated reconciliation has passed end-to-end testing.</p>
+</section>
+
+<section id="messaging">
+<h2>9. WhatsApp and Telegram</h2>
+<h3>WhatsApp</h3>
+<p>Selected direction: WhatsApp Web integration. Intended functionality includes receiving customer messages, automated replies, enquiry routing, quotation information, booking links, operator notifications and conversation history. Historical readiness was false; live messaging must not be assumed operational.</p>
+<h3>Telegram</h3>
+<p>Intended for administrator notifications, operational alerts, payment notifications, daily reports and bot-based management. A BotFather token had previously been configured, but the administrator chat ID and actual production message delivery still required verification.</p>
+</section>
+
+<section id="media">
+<h2>10. Content management and media monetization</h2>
+<p>The media system is intended to manage content inventory, persona assignment, categorization, teaser creation, paid-media publishing, private storage, customer access permissions and revenue reporting.</p>
+<div class="flow">
+<div class="step">Content creation &amp; upload</div><span class="arrow">→</span><div class="step">Quality control &amp; classification</div><span class="arrow">→</span><div class="step">Metadata &amp; private storage</div><span class="arrow">→</span><div class="step">Pricing &amp; approval</div>
+</div>
+<div class="flow">
+<div class="step">Distribution</div><span class="arrow">→</span><div class="step">Customer purchase</div><span class="arrow">→</span><div class="step">Payment reconciliation</div><span class="arrow">→</span><div class="step">Authorized access</div>
+</div>
+<p>The proposed Cloudflare R2 migration was intended to reduce the cost of storing the larger media library. No complete migration or end-to-end paid-content delivery should be marked complete without an object inventory and successful access tests.</p>
+</section>
+
+<section id="automation">
+<h2>11. Automation and workflow architecture</h2>
+<p>Four major workflow maps were documented:</p>
+<ol>
+<li>WhatsApp inquiry to booking.</li>
+<li>Content upload to payment.</li>
+<li>Lead capture to conversion.</li>
+<li>Daily automation cycle.</li>
+</ol>
+<p>Tools considered or included in planning were Maxine AI, Gemini, Groq, Postiz, Buffer, n8n, Telegram, Cloudflare, Supabase and Render.</p>
+<p>The daily workflow design included content production, quality assurance, publishing, inbox processing, health monitoring, reporting and revenue tracking. The stated 90% automation coverage and conversion figures are design targets or estimates, not measured production results.</p>
+</section>
+
+<section id="decisions">
+<h2>12. Recorded project decisions</h2>
+<table><thead><tr><th>Area</th><th>Recorded direction</th></tr></thead><tbody>
+<tr><td>Website design</td><td>Burgundy, black and gold</td></tr>
+<tr><td>Website hosting</td><td>Cloudflare Worker historically deployed; later Vercel deployment also recorded</td></tr>
+<tr><td>Database</td><td>New Supabase project <code>rjykqjokbbiveujixuxf</code> selected</td></tr>
+<tr><td>Backend</td><td>Maxine on Render</td></tr>
+<tr><td>Source control</td><td>GitHub</td></tr>
+<tr><td>Calendar</td><td>Cal.com</td></tr>
+<tr><td>Deposit policy</td><td>25%</td></tr>
+<tr><td>Currency</td><td>AED and USD</td></tr>
+<tr><td>Payments</td><td>PayPal Business first</td></tr>
+<tr><td>Media storage</td><td>Private storage; R2 recommended for large media library</td></tr>
+<tr><td>CMS</td><td>Supabase-backed CMS</td></tr>
+<tr><td>Messaging</td><td>WhatsApp Web and Telegram</td></tr>
+</tbody></table>
+</section>
+
+<section id="status">
+<h2>13. Consolidated project status</h2>
+<p>This status summary distinguishes historical evidence from verified current operation.</p>
+<table><thead><tr><th>Component</th><th>Last established position</th><th>Status</th></tr></thead><tbody>
+<tr><td>Cloudflare website</td><td>Worker deployment recorded</td><td><span class="status warn">Needs live audit</span></td></tr>
+<tr><td>Cloudflare Pages</td><td>No confirmed Pages deployment in available record</td><td><span class="status neutral">Unverified</span></td></tr>
+<tr><td>Vercel website</td><td>Successful deployment recorded</td><td><span class="status warn">Needs live audit</span></td></tr>
+<tr><td>GitHub</td><td>Repositories and commits documented</td><td><span class="status warn">Needs synchronization audit</span></td></tr>
+<tr><td>Supabase</td><td>New project selected</td><td><span class="status warn">Needs schema/connectivity audit</span></td></tr>
+<tr><td>Supabase CMS</td><td>Initialization previously failed</td><td><span class="status bad">Blocked historically</span></td></tr>
+<tr><td>Render Maxine</td><td>Service/deployment documented; later 503 reported</td><td><span class="status bad">Needs recovery</span></td></tr>
+<tr><td>AI agent</td><td>Code and routing developed</td><td><span class="status warn">Not confirmed live</span></td></tr>
+<tr><td>WhatsApp</td><td>Integration developed/planned; readiness false historically</td><td><span class="status bad">Not ready historically</span></td></tr>
+<tr><td>Telegram</td><td>Bot setup started</td><td><span class="status warn">Incomplete</span></td></tr>
+<tr><td>Cal.com</td><td>Selected</td><td><span class="status warn">End-to-end incomplete</span></td></tr>
+<tr><td>PayPal</td><td>Business verified; backend work developed</td><td><span class="status warn">Reconciliation needs testing</span></td></tr>
+<tr><td>CRM</td><td>Database and workflow designed</td><td><span class="status warn">Needs verification</span></td></tr>
+<tr><td>Media Vault</td><td>Architecture planned</td><td><span class="status warn">Migration unverified</span></td></tr>
+<tr><td>Automation</td><td>Workflow maps completed</td><td><span class="status warn">Production execution unverified</span></td></tr>
+</tbody></table>
+</section>
+
+<section id="blockers">
+<h2>14. Outstanding technical blockers</h2>
+<h3>Priority 1 — Infrastructure recovery</h3>
+<ol><li>Identify the authoritative production website.</li><li>Confirm Cloudflare Worker deployment and whether a separate Pages project exists.</li><li>Inspect Render and resolve HTTP 503.</li><li>Confirm the authoritative Supabase project.</li><li>Verify database connectivity and credentials.</li><li>Repair CMS initialization.</li></ol>
+<h3>Priority 2 — Business functionality</h3>
+<ol start="7"><li>Complete the approved catalogue and pricing.</li><li>Connect website enquiries to Maxine.</li><li>Complete WhatsApp and Telegram integration.</li><li>Complete Cal.com booking functionality.</li><li>Test PayPal payment reconciliation.</li><li>Complete CRM persistence.</li></ol>
+<h3>Priority 3 — Growth and automation</h3>
+<ol start="13"><li>Complete media storage migration.</li><li>Implement the private Vault and access controls.</li><li>Complete content publishing automation.</li><li>Implement management reporting.</li><li>Test automated customer follow-ups.</li></ol>
+</section>
+
+<section id="roadmap">
+<h2>15. Recommended recovery roadmap</h2>
+<ol>
+<li><strong>Infrastructure audit:</strong> Cloudflare, GitHub, Supabase and Render. Record actual project IDs, domains, deployment hashes and current health.</li>
+<li><strong>Restore the website:</strong> Select the canonical production version, preserve the burgundy-and-gold design, and verify links and forms.</li>
+<li><strong>Repair Supabase and CMS:</strong> Restore database connectivity, authentication, content editing and media uploads.</li>
+<li><strong>Restore Maxine:</strong> Fix Render, verify database connectivity and reconnect the frontend.</li>
+<li><strong>Complete customer operations:</strong> WhatsApp, approved catalogue, quotations, CRM, calendar and payment verification.</li>
+<li><strong>Complete monetization:</strong> Private media storage, Vault, access control and revenue tracking.</li>
+<li><strong>Activate automation:</strong> Daily reporting, content workflows, monitoring and operational alerts.</li>
+</ol>
+<div class="callout"><strong>Recovery principle:</strong> Audit and recover existing work before rebuilding. Preserve data and assets. Back up before migrations. Make reversible changes. Test each integration before moving to the next phase.</div>
+</section>
+
+<section id="links">
+<h2>16. Platform reference directory</h2>
+<table><thead><tr><th>Platform</th><th>Entry point</th></tr></thead><tbody>
+<tr><td>Cloudflare website</td><td><a href="https://houseofkeyshaempiredxb.zarathebosslady18.workers.dev">Historical Worker URL</a></td></tr>
+<tr><td>Cloudflare dashboard</td><td><a href="https://dash.cloudflare.com/">dash.cloudflare.com</a></td></tr>
+<tr><td>Vercel website</td><td><a href="https://house-of-keysha.vercel.app">house-of-keysha.vercel.app</a></td></tr>
+<tr><td>Vercel dashboard</td><td><a href="https://vercel.com/dashboard">vercel.com/dashboard</a></td></tr>
+<tr><td>Supabase dashboard</td><td><a href="https://supabase.com/dashboard">supabase.com/dashboard</a></td></tr>
+<tr><td>Render dashboard</td><td><a href="https://dashboard.render.com/">dashboard.render.com</a></td></tr>
+<tr><td>Maxine health endpoint</td><td><a href="https://maxine-ai-concierge.onrender.com/health">Maxine /health</a></td></tr>
+<tr><td>GitHub</td><td><a href="https://github.com/">github.com</a></td></tr>
+<tr><td>Cal.com</td><td><a href="https://app.cal.com/">app.cal.com</a></td></tr>
+</tbody></table>
+<p class="small">These are known project entry points, not a live uptime report. Some dashboards require the project owner's authenticated account.</p>
+</section>
+
+<section id="instructions">
+<h2>17. Instructions to Manus — required next actions</h2>
+<div class="card">
+<h3>Mission</h3>
+<p>Take ownership of the existing House of Keysha infrastructure and carry out a controlled technical recovery. The goal is to restore and consolidate the existing system, not to create another disconnected prototype.</p>
+<h3>Operating rules</h3>
+<ol>
+<li>Do not create duplicate websites, repositories, databases, storage buckets or backend services unless the audit proves they are necessary and approval is obtained.</li>
+<li>Inspect the existing Cloudflare account and determine whether the website is on Workers, Pages, or both.</li>
+<li>Inspect Vercel and identify the current production deployment, if any.</li>
+<li>Inspect GitHub repositories, branches, commits and deployment connections before modifying code.</li>
+<li>Inspect all relevant Supabase projects. Determine which one contains the authoritative data. Do not delete or migrate data without a backup and explicit approval.</li>
+<li>Inspect the Render service and logs. Diagnose the 503 before changing application architecture.</li>
+<li>Never print or expose API keys, tokens, service-role keys, webhook secrets or customer personal data in reports.</li>
+<li>Preserve the burgundy, black and gold brand direction.</li>
+<li>Report each task as <strong>Done</strong>, <strong>Pending</strong>, <strong>Blocked</strong> or <strong>Not applicable</strong>, with evidence.</li>
+<li>Do not claim a service is live until a real test succeeds.</li>
+</ol>
+<h3>Required first deliverable</h3>
+<p>Produce an infrastructure audit showing:</p>
+<ul>
+<li>Canonical website URL and hosting platform.</li>
+<li>Cloudflare Worker and Pages project names, if present.</li>
+<li>Canonical GitHub repository, branch and latest production commit.</li>
+<li>Authoritative Supabase project reference, tables, buckets and connectivity test.</li>
+<li>Render service status, latest deployment, failing log evidence and health endpoint result.</li>
+<li>Environment-variable names present or missing, without values.</li>
+<li>Website-to-backend and backend-to-database connection results.</li>
+<li>Backups available and risks identified.</li>
+</ul>
+<h3>Definition of recovered</h3>
+<p>The system is recovered only when the canonical website loads, its enquiry flow reaches Maxine, Maxine can read and write the correct Supabase records, approved catalogue information is served correctly, booking and payment workflows pass controlled tests, and operational alerts reach the administrator.</p>
+</div>
+</section>
+
+<footer>
+<strong>HOUSE OF KEYSHA EMPIRE</strong><br>
+Master Technical &amp; Operational Dossier · Version 1.0 · 18 December 2026<br>
+Internal handover document. Historical configuration details must be verified against the live platforms before operational changes are made.
+</footer>
+</main>
+</div>
+</div>
+</body>
+</html>
